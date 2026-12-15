@@ -1,0 +1,13 @@
+Best epoch: 300
+Test accuracy: 0.946809
+Macro F1-score: 0.940797
+
+              precision    recall  f1-score   support
+
+         OFF       0.84      0.95      0.89        22
+     HEATING       0.97      0.92      0.94        36
+     COOLING       1.00      0.97      0.99        36
+
+    accuracy                           0.95        94
+   macro avg       0.94      0.95      0.94        94
+weighted avg       0.95      0.95      0.95        94
